@@ -1,16 +1,20 @@
-## Hi there 👋
+<h1 align="center"> Hello, I'm Qise 🦣</h1>
 
-<!--
-**BigQise/BigQise** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">Software engineer and tech enjoyer</h3>
 
-Here are some ideas to get you started:
+</br>
+I'm Computer Science Student in my final year of a B.S. degree, and I enjoy solving complex problems as well as the creative aspect of coding and engineering software that exceeds the desired outcomes and creates an intuitive experience.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</br>
+</br>
+
+**I am:**
+- Software Engineer at EWS USA
+- Vice President of App Developers Club
+- not a larper
+- 1x hackathon winner (1st place at MinneHack 2026)
+
+</br>
+<div align="center">
+<a href="https://qisesalem.dev/">qisesalem.dev</a>
+</div>
