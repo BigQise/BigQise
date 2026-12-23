@@ -3,7 +3,9 @@
 <h3 align="center">Software engineer and tech enjoyer</h3>
 
 </br>
-I'm a Computer Science Student in my final year of a B.S. degree, and I enjoy solving complex problems as well as the creative aspect of coding and engineering software that exceeds the desired outcomes and creates an intuitive experience.
+I'm a Computer Science Student in my final year of a B.S. degree. I enjoy the process of solving problems as well as the creative aspect of coming up with solutions. I aim to engineer software that exceeds the desired outcomes and creates an intuitive experience. 
+
+Strive for excellence.
 
 </br>
 </br>
