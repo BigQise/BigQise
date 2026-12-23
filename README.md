@@ -5,8 +5,6 @@
 </br>
 I'm a Computer Science Student in my final year of a B.S. degree. I enjoy the process of solving problems as well as the creative aspect of coming up with solutions. I aim to engineer software that exceeds the desired outcomes and creates an intuitive experience. 
 
-Strive for excellence.
-
 </br>
 </br>
 
@@ -18,5 +16,7 @@ Strive for excellence.
 
 </br>
 <div align="center">
+Strive for excellence.
+</br>
 <a href="https://qisesalem.dev/">qisesalem.dev</a>
 </div>
